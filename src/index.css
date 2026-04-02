@@ -1,0 +1,23 @@
+@custom-variant dark (&:where(.dark, .dark *));
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "light";
+}
+
+@plugin "daisyui/theme" {
+  name: "dark";
+}
+
+@plugin "daisyui/theme" {
+  name: "dracula";
+}
+
+@plugin "daisyui/theme" {
+  name: "synthwave";
+}
+
+html{
+  scroll-behavior: smooth;
+}
