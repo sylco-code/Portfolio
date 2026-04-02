@@ -1,4 +1,4 @@
-import Title from "./title"
+import Title from "./Title"
 
 import img1 from '../assets/projects/1.png';
 import img2 from '../assets/projects/2.png';

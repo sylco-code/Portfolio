@@ -1,4 +1,4 @@
-import Title from "./title"
+import Title from "./Title"
 
 import imgCSS from "../assets/techno/css.png";
 import imgJS from "../assets/techno/js.png";
